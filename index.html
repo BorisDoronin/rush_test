@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Гонки Telegram</title>
+    <!-- Обязательно подключаем библиотеку Telegram Web App -->
+    <script src="telegram.org"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Холст для нашей игры -->
+    <canvas id="gameCanvas"></canvas>
+    
+    <!-- Окно окончания игры (изначально скрыто) -->
+    <div id="game-overlay" style="display: none;">
+        <h1>Игра окончена!</h1>
+        <p>Ваш счет: <span id="finalScore"></span></p>
+        <!-- Кнопка вызывает функцию отправки счета из game.js -->
+        <button onclick="sendScoreToTelegram()">Отправить счет в Telegram</button>
+    </div>
+    
+    <!-- Подключаем основной скрипт игры -->
+    <script src="game.js"></script>
+</body>
+</html>
